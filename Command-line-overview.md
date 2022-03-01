@@ -1,4 +1,4 @@
-# Install an extension
+# Command line overview
 
 ## Query extensions by name
 You can query packages like so using the query command:
